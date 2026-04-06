@@ -1,0 +1,13 @@
+<header>
+  <h1>Community Feed</h1>
+</header>
+
+<main>
+  @for (post of posts; track post.title; let i = $index) {
+    <article class="card">
+      <h2>{{ post.title }}</h2>
+      <p>{{ post.description }}</p>
+      <button (click)="deletePost(i)">Delete</button>
+    </article>
+  }
+</main>
